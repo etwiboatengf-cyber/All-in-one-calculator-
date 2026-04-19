@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+        <title></title>
+    </head>
+    <body onclick="">
+        
+
+        <div id="menu" onclick="MENU()">
+            <div id="bar1"></div>
+            <div id="bar2"></div>
+            <div id="bar3"></div>
+        </div>
+
+        <div id="up">
+            <div id="dropdown">
+            <a id="temp" onclick="TEMP()">TEMPERATURE</a>
+            <a id="TIME" onclick="TIME()">TIME</a>
+            <a id="cal" onclick="CAL()">CALCULATOR</a>
+            </div>
+            </div>
+
+
+        <article id="convert">
+            <div id="design">
+            <div class="temp">
+            <h2 class="e">
+                TEMPERATURE CONVERTER
+            </h2>
+            <label for="celcius"><h4>DEGREE CELCIUS</h4></label>
+            <input id="celcius" value="0" onchange="CEL(this.value)" oninput="CEL(this.value)">
+            <label for="fahrenheit"><h4>DEGREE FAHRENHEIT</h4></label>
+            <input type="" value="0" id="fahrenheit" oninput="FAH(this.value)" onchange="FAH(this.value)">
+            <label for="kelvin"><h4>DEGREE KELVIN</h4></label>
+            <input id="kelvin" value="0" onchange="KEL(this.value)" oninput="KEL(this.value)">
+           
+            </div>
+            </div>
+        </article>
+
+        <article id="convert.time">
+            <div id="design.time">
+                <div id="back">
+                    <h2>TIME CONVERTERS</h2>
+            <label for="seconds"><h3>SECOND<span id="sec"></span></h3></label>
+            <input id="seconds" value="0" oninput="SECONDS(this.value)" onchange="SECONDS(this.value)">
+            <label for="minutes"><h3 >MINUTE<span id="min"></span></h3></label>
+            <input id="minutes" value="0" onchange="MINUTES(this.value)" oninput="MINUTES(this.value)">
+            <label for="hours"><h3 >HOUR<span id="hou"></span></h3></label>
+            <input id="hours" value="0" onchange="HOURS(this.value)" oninput="HOURS(this.value)">
+            <label for="days"><h3 >DAY <span id="day" ></span></h3></label>
+            <input id="days" value="0" onchange="DAYS(this.value)" oninput="DAYS(this.value)">
+            <label for="weeks"><h3 id="wee">WEEK</h3></label>
+            <input type="text" value="0" onchange="WEEKS(this.value)" oninput="WEEKS(this.value)" id="weeks">
+            </div>
+</div>
+        </article>
+
+
+        <article id="CALC">
+            <div id="calcus">
+
+                <input type="text" id="display" placeholder="0" readonly>
+
+                <button id="btn" onclick="PRESS('7')" >7</button>
+                <button id="btn" onclick="PRESS('8')">8</button>
+                <button id="btn" onclick="PRESS('9')" >9</button>
+                  <button id="btn" onclick="PRESS('+')">+</button>
+
+                  
+                <button id="btn" onclick="PRESS('4')" >4</button>
+                <button id="btn" onclick="PRESS('5')" >5</button>
+                <button id="btn" onclick="PRESS('6')" >6</button>
+              <button id="btn" onclick="PRESS('/')" >/</button>
+
+              
+                <button id="btn" onclick="PRESS('1')" >1</button>
+                <button id="btn" onclick="PRESS('2')" >2</button>
+                <button id="btn" onclick="PRESS('3')" >3</button>
+                <button id="btn" onclick="PRESS('-')" >-</button>
+
+
+                
+                <button id="btn" onclick="PRESS('00')" >00</button>
+                <button id="btn" onclick="PRESS('.')" >.</button>
+                <button id="btn" onclick="PRESS('0')" >0</button>
+               <button id="btn" onclick="PRESS('*')">*</button>
+
+                
+                <button id="clear"  onclick="CLEAR()" >AC</button>
+                <button id="btn" onclick="PRESS('%')">%</button>
+                <button id="equal" onclick="EQUAL()" >=</button>
+
+                <button id="btn" onclick="PRESS('(')" >(</button>
+                <button id="btn" onclick="PRESS(')')" >)</button>
+                <button id="del" onclick="DEL()" >DEL</button>
+            
+
+
+            </div>
+        </article>
+
+        <script src="index.js"></script>
+    </body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
